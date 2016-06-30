@@ -7,6 +7,17 @@ Web上で変数の中身を出力する手順です。
 
 ### 2.Web.config への追記
 対象アプリケーションの Web.config に以下の設定を追加します。
+
+#### IIS7以降
+```
+<system.webServer>
+  <modules>
+    <add name="DebugHttp" type="Sdx.Web.HttpModule" />
+  </modules>
+</system.webServer>
+```
+
+#### IIS6以前
 ```
 <system.web>
   <httpModules>
@@ -14,7 +25,8 @@ Web上で変数の中身を出力する手順です。
   </httpModules>
 </system.web>
 ```
-`<system.web>` や `<httpModules>` が既にある場合はその中に追加します。
+
+※既存の要素がある場合はその中に追加します。
 
 ### 3.cookie の追加
 sdx_debug_mode = 1 を cookie に追加します。
