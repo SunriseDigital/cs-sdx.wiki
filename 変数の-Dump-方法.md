@@ -77,8 +77,7 @@ var dump = Sdx.Diagnostics.Debug.Dump(str);// => String(10) 何の変哲もな�
 その場合、別ページに遷移する前に例外を投げるようにして、例外のメッセージとしてDump出力結果を渡すと、このような状況でもdumpすることが可能です。
 ```C#
 var str = "何の変哲もない文字列";
-var dump = Sdx.Diagnostics.Debug.Dump(str);
-throw new Exception(dump);//リダイレクト前にページでdump結果を確認できる
+throw new Exception(Sdx.Diagnostics.Debug.Dump(str));//リダイレクト前にページでdump結果を確認できる
 ```
 
 前述のファイルに出力する方法でもDump可能ですが、Web上でリダイレクト前に変数の中身を確認してみたい場合はお試しください。
