@@ -35,7 +35,7 @@ Debug をよく使う場合は cookie に有効期限を設定しておくとい
 ブラウザのコンソールを開いて、以下のコードを実行します。
 ```JS
 //2020年6月いっぱいを有効期限にしたい場合の例
-document.cookie='sdx_debug_mode=1; expires='+new Date(2017, 6).toUTCString();
+document.cookie='sdx_debug_mode=1; expires='+new Date(2020, 6).toUTCString();
 ```
 
 これで準備は完了です。
