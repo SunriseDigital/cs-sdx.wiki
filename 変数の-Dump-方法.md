@@ -96,6 +96,8 @@ throw new Exception(Sdx.Diagnostics.Debug.Dump(str));//リダイレクト前に�
 
 ## Cookieにsdx_debug_modeを追加するブックマークレット
 
+**デバックモードをON・OFFするブックマークレットです。**
+
 #### ブックマークレット
 ```
 javascript:(function(){var targetCookie="sdx_debug_mode=1";string=document.cookie;booleanCheck=string.indexOf("sdx_debug_mode",0);if(booleanCheck==-1){/*cookie追加*/document.cookie=targetCookie+";";}else{/*cookie削除*/date=new Date();date.setTime(0);document.cookie=targetCookie+";expires="+date.toGMTString();}})();
