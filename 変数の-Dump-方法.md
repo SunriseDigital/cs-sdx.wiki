@@ -70,8 +70,8 @@ var str = "ブラウザに表示されたら困る文字列";
 Sdx.Diagnostics.Debug.DumpToFile(str, "/path/to/project/test.txt");
 ```
 
-上記のようにパスの指定を行った場合、`C:\path\to\project\text.txt` に出力されます
-text.txt の中身はこのようになります。
+上記のようにパスの指定を行った場合、`C:\path\to\project\test.txt` に出力されます
+test.txt の中身はこのようになります。
 ```
 [2016-06-30 18:49:23] String(16) ブラウザに表示されたら困る文字列
 ```
