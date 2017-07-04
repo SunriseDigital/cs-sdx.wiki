@@ -123,3 +123,8 @@ javascript:(function(){
   }
 })();
 ```
+
+## コンソールアプリ実行時にプロンプト上に Dump する
+コンソールアプリの開発作業を行う場合、`Sdx.Context.Current.Debug.Log(hoge)` では Dump ができません。  
+ここでは `Sdx.Diagnostics.Debug.Console()` メソッドを使うと、コンソールアプリの実行時に  
+プロンプト上に変数の中身などを出力できます。(出力結果は `Sdx.Diagnostics.Debug.Dump()` と同じです。)
