@@ -125,6 +125,15 @@ javascript:(function(){
 ```
 
 ## コンソールアプリ実行時にプロンプト上に Dump する
-コンソールアプリの開発作業を行う場合、`Sdx.Context.Current.Debug.Log(hoge)` では Dump ができません。  
-ここでは `Sdx.Diagnostics.Debug.Console()` メソッドを使うと、コンソールアプリの実行時に  
+`Sdx.Diagnostics.Debug.Console()` メソッドを使うと、コンソールアプリの実行時に  
 プロンプト上に変数の中身などを出力できます。(出力結果は `Sdx.Diagnostics.Debug.Dump()` と同じです。)
+
+## Sdx.Context.Current.Debug.Log() の出力先を切り替える
+Sdx.Diagnostics.Debug の [**Out**](https://github.com/SunriseDigital/cs-sdx/blob/master/Sdx/Diagnostics/Debug.cs#L26)プロパティに 
+**Console.Out** を設定するとコンソールに出力し、**Sdx.Diagnostics.DebugHtmlWriter** を設定すると、WEBページのデバッグディスプレイに出力します。
+
+- 設定例
+  - Console.Out
+    - https://github.com/SunriseDigital/cs-sdx/blob/master/UnitTest/BaseTest.cs#L51
+  - Sdx.Diagnostics.DebugHtmlWriter
+    - https://github.com/SunriseDigital/cs-sdx/blob/593159c80a17f60d11b5ebbdc94828175aa48906/Sdx/Web/HttpModule.cs#L51
